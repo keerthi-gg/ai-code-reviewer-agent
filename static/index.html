@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Code Review Agent</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>🤖 AI Code Review Agent</h1>
+      <p>Enter a GitHub repo and PR number to get an instant AI review.</p>
+
+      <form id="review-form">
+        <div class="form-group">
+          <label for="repo_url">Repository URL</label>
+          <input
+            type="text"
+            id="repo_url"
+            placeholder="Paste GitHub URL here"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="pr_number">Pull Request Number</label>
+          <input
+            type="number"
+            id="pr_number"
+            placeholder="Paste PR number here"
+            required
+          />
+        </div>
+
+        <button type="submit" id="submit-btn">
+          <span class="btn-text">Start Review</span>
+        </button>
+      </form>
+
+      <div id="loader" class="loader" style="display: none"></div>
+
+      <div id="results-container"></div>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
